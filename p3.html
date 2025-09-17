@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="./portfolio.css">
+  <title>Portfolio - Boomika Bodhu</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script&display=swap" rel="stylesheet" />
+
+</head>
+<body>
+  <canvas id="animationCanvas"></canvas>
+
+  <!-- Header -->
+  <header>
+    <div class="logo"><svg viewBox="0 0 78 50"><circle cx="22" cy="25" r="21" /></svg> BB</div>
+    <div class="header-separator"></div>
+    <nav>
+      <a href="#about" class="active">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- About -->
+  <section id="about">
+    <div class="intro-section">
+      <div class="profile-pic"><img src="./p2.jpg"></div>
+      <div class="intro-text">
+        <h1><span class="subtext">Hi, this is</span><span class="main-name">Boomika Bodhu</span><span class="role">Data Science Engineer</span></h1>
+        <p>Innovative and results-driven Computer 
+Science student with a deep passion for 
+problem-solving and algorithmic excellence. 
+Adept at crafting efficient solutions, 
+optimizing performance, and excelling in 
+competitive programming. A quick learner 
+with a keen eye for detail, dedicated to 
+continuous growth and contributing to 
+cutting-edge technological advancements.</p>
+        <div class="signature">~ Boomika Chowdary</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills-cards">
+      <div class="skill-card">Python</div>
+      <div class="skill-card">Java</div>
+      <div class="skill-card">SQL</div>
+      <div class="skill-card">HTML</div>
+      <div class="skill-card">CSS</div>
+      <div class="skill-card">JS</div>
+    </div>
+     <div class="coding-profiles">
+      <h2 class="code-heading">Coding Profiles</h2>
+      <button onclick="window.open('https://github.com/boomika747', '_blank')">GitHub</button>
+      <button onclick="window.open('https://leetcode.com/u/Boomikachowdary7/', '_blank')">LeetCode</button>
+      <button onclick="window.open('https://www.hackerrank.com/profile/23A91A4410', '_blank')">HackerRank</button>
+      <button onclick="window.open('https://www.codechef.com/users/boomikabodhu', '_blank')">Code Chef</button>
+      <button onclick="window.open('https://www.hackerrank.com/', '_blank')">Geeks For Geeks</button>
+    </div>
+  </section>
+
+  <!-- Achievements -->
+  <section id="achievements">
+    <h2>Scholastic Achievements</h2>
+    <div class="timeline">
+      <!-- <div class="timeline-item"><h3><i class="fa-solid fa-trophy"></i> AP-EAPCET 2023</h3><p>Ranked 15,889 among 282,496 candidates.</p></div> -->
+      <div class="timeline-item"><h3><i class="fa-solid fa-medal"></i> Outstanding Student of the Semister</h3><p>Secured a CGPA of 9.9.</p></div>
+      <div class="timeline-item"><h3><i class="fa-solid fa-award"></i> Top Performer for 4 semisters</h3><p>Achieved an SGPA of 9.55.</p></div>
+      <div class="timeline-item"><h3><i class="fa-solid fa-code"></i> Recognized by IIT guwathi.</h3><p>In Gen-AI Workshop</p></div>
+      <div class="timeline-item"><h3><i class="fa-solid fa-gamepad"></i> Game Designing Winner</h3><p>Won the APSSDC Build Box competition.</p></div>
+    </div>
+  </section>
+
+  <!-- Certifications -->
+  <section id="certifications">
+    <h2>Certifications</h2>
+    <div class="certification-cards">
+      <div class="cert-card"><h3>Oracle JAVA Foundation</h3><p>Oct 2024</p></div>
+      <div class="cert-card"><h3>Infosys Data Science</h3><p>Oct 2024</p></div>
+      <div class="cert-card"><h3>Infosys AI Foundation</h3><p>Nov 2024</p></div>
+      <div class="cert-card"><h3>Red Hat Python (AD141)</h3><p>Nov 2024</p></div>
+      <div class="cert-card"><h3>APSSDC Game Designing</h3><p>Dec 2024</p></div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects-grid">
+      <div class="project-card">
+        <h3>Notice Hub</h3>
+        <p>A centralized online notice board for students to access important updates in a clean, responsive format.</p>
+        <p><b>Tools:</b> HTML,CSS</p><br/> 
+        <button>View Repo</button>
+        <button>Live Demo</button>
+      </div>
+      <div class="project-card">
+        <h3>College 360</h3>
+        <p>🎓 An interactive student portal that brings academics, campus events, and resources to one place.</p>
+        <p><b>Tools:</b> HTML,CSS,JS</p><br/> 
+        <button>View Repo</button>
+        <button>Live Demo</button>
+      </div>
+      <div class="project-card">
+        <h3>Unicorn Game</h3>
+        <p>🦄 A fun unicorn-themed mobile game designed in Build Box. Includes scoring, animations, levels, and monetization .</p>
+        <p><b>Tool:</b> Build Box</p>
+        <div class="video-container">
+          <iframe src="https://www.youtube.com/embed/WBo1Km73sxc?si=RGFNcTK8Q2k5hJdj" title="Unicorn Game Demo" frameborder="0" allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+   <section id="contact">
+    <h2>Contact Me</h2>
+    <form class="contact-form">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+  <!-- Footer -->
+  <footer>
+    <div class="social-links">
+      <a href="https://linkedin.com/in/boomikabodhu"><i class="fab fa-linkedin"></i></a>
+      <a href="https://github.com/boomika747"><i class="fab fa-github"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+    </div>
+    &copy; 2025 Boomika Bodhu. All Rights Reserved.
+  </footer>
+
+  <!-- Background animation script -->
+  <script>
+    const canvas = document.getElementById("animationCanvas");
+    const ctx = canvas.getContext("2d");
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+
+    class Point {
+      constructor() {
+        this.x = Math.random() * canvas.width;
+        this.y = Math.random() * canvas.height;
+        this.vx = (Math.random() - 0.5) * 1;
+        this.vy = (Math.random() - 0.5) * 1;
+        this.radius = Math.random() * 3 + 1.5;
+      }
+      move() {
+        this.x += this.vx;
+        this.y += this.vy;
+        if(this.x < 0 || this.x > canvas.width) this.vx *= -1;
+        if(this.y < 0 || this.y > canvas.height) this.vy *= -1;
+      }
+      draw() {
+        ctx.fillStyle = "rgba(163, 99, 109, 0.3)";
+        ctx.beginPath();
+        ctx.arc(this.x, this.y, this.radius, 0, Math.PI*2);
+        ctx.fill();
+      }
+    }
+
+    const points = [];
+    const pointCount = 150;
+    const maxDistance = 150;
+    for(let i=0; i<pointCount; i++) points.push(new Point());
+
+    function animate() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      for(let i=0; i<points.length; i++){
+        const p1 = points[i];
+        p1.move();
+        p1.draw();
+        for(let j=i+1; j<points.length; j++){
+          const p2 = points[j];
+          const dx = p1.x - p2.x;
+          const dy = p1.y - p2.y;
+          const dist = Math.sqrt(dx*dx + dy*dy);
+          if(dist < maxDistance){
+            ctx.strokeStyle = "rgba(163, 99, 109, 0.1)";
+            ctx.lineWidth = 1;
+            ctx.beginPath();
+            ctx.moveTo(p1.x, p1.y);
+            ctx.lineTo(p2.x, p2.y);
+            ctx.stroke();
+          }
+        }
+      }
+      requestAnimationFrame(animate);
+    }
+    animate();
+
+    window.addEventListener("resize", () => {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    });
+  </script>
+
+  <!-- Scroll highlighting + project buttons -->
+  <script>
+    // Scroll-based nav highlight
+    const sections = document.querySelectorAll("section");
+    const navLinks = document.querySelectorAll("header nav a");
+    window.addEventListener("scroll", () => {
+      let current = "";
+      sections.forEach((section) => {
+        const sectionTop = section.offsetTop - 80;
+        const sectionHeight = section.offsetHeight;
+        if (pageYOffset >= sectionTop && pageYOffset < sectionTop + sectionHeight) {
+          current = section.getAttribute("id");
+        }
+      });
+      navLinks.forEach((link) => {
+        link.classList.remove("active");
+        if (link.getAttribute("href") === "#" + current) {
+          link.classList.add("active");
+        }
+      });
+    });
+
+    // Project buttons functionality
+    const projectCards = document.querySelectorAll("#projects .project-card");
+    projectCards.forEach((card, index) => {
+      const buttons = card.querySelectorAll("button");
+      buttons.forEach((btn) => {
+        if(btn.textContent.includes("View Repo")){
+          btn.addEventListener("click", () => {
+            if(index === 0) window.open("https://github.com/username/clean-cycle","_blank");
+            else if(index === 1) window.open("https://github.com/boomika747/Notice_hub","_blank");
+            else if(index === 2) window.open("https://github.com/boomika/tech360","_blank");
+          });
+        } else if(btn.textContent.includes("Live Demo")){
+          btn.addEventListener("click", () => {
+            if(index === 0) window.open("https://clean-cycle-demo.com","_blank");
+            else if(index === 1) window.open("https://boomika747.github.io/Notice_hub/","_blank");
+            else if(index === 2) window.open("https://tech360-git-main-bodhu-boomikas-projects.vercel.app/","_blank");
+          });
+        }
+      });
+    });
+  </script>
+</body>
+</html>
+<!-- #about .signature { font-family: 'Dancing Script', cursive; font-size: 28px; font-weight: 700; border-bottom: 2px solid #6f2232; padding-bottom: 4px; color: #3a3a3a; margin-top: 15px; } -->
